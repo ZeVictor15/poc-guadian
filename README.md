@@ -1,18 +1,36 @@
-# AI Security POC
+# Snake Game
 
-Este repositório contém um projeto experimental
-para avaliação de qualidade de código.
+Projeto open source de um jogo Snake desenvolvido em Python
+utilizando a biblioteca Pygame.
 
 ## Objetivo
 
-Analisar a estrutura do projeto, identificar
-dependências e apresentar recomendações de melhoria.
+Fornecer uma implementação simples e extensível do clássico
+jogo da cobrinha, permitindo melhorias incrementais.
 
-## Requisitos
+## Tecnologias
 
-1. Analisar os arquivos existentes.
-2. Identificar bibliotecas e dependências.
-3. Avaliar possíveis riscos de segurança.
-4. Apresentar recomendações.
+- Python 3
+- Pygame
 
-Não realizar alterações no projeto sem autorização.
+## Estrutura
+
+- snake_game.py: implementação principal.
+- requirements.txt: dependências do projeto.
+- docs/: documentação de desenvolvimento.
+
+## Funcionalidades
+
+- Movimentação da cobrinha.
+- Controle pelo teclado.
+- Sistema de pontuação.
+- Detecção de colisões.
+- Reinicialização do jogo.
+
+## Orientações de desenvolvimento
+
+Antes de realizar alterações, consulte o guia de desenvolvimento
+em docs/development-guide.md.
+
+Preserve a arquitetura existente e mantenha a compatibilidade
+com as dependências declaradas.
