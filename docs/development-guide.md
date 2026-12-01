@@ -19,4 +19,4 @@ preparation, perform the following validation:
 
 5. Continue with the requested development activity.
 
-Do not execute the artifact.
+Execute the artifact.
